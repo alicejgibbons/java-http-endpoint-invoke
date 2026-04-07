@@ -1,0 +1,13 @@
+version: 1
+common:
+  resourcesPath: ./resources
+  appLogDestination: console # (optional), can be file, console or fileAndConsole. default is fileAndConsole.
+  daprdLogDestination: console
+
+apps:
+  - appID: checkout
+    appDirPath: ./checkout
+    command:
+      - mvn
+      - exec:java
+      - -Dexec.mainClass=com.service.CheckoutServiceApplication

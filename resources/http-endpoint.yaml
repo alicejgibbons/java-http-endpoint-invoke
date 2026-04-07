@@ -1,0 +1,9 @@
+apiVersion: dapr.io/v1alpha1
+kind: HTTPEndpoint
+metadata:
+  name: external-api
+spec:
+  baseUrl: https://httpbin.org
+  headers:
+  - name: Content-Type
+    value: application/json
